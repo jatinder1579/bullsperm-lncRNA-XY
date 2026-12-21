@@ -1,0 +1,30 @@
+name: cnci_py2_env
+channels:
+  - conda-forge
+  - bioconda
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+dependencies:
+  - _openmp_mutex=4.5
+  - ca-certificates=2026.6.17
+  - certifi=2019.11.28
+  - ld_impl_linux-64=2.45.1
+  - libffi=3.2.1
+  - libgcc=15.2.0
+  - libgcc-ng=15.2.0
+  - libgomp=15.2.0
+  - libsqlite=3.46.0
+  - libstdcxx=15.2.0
+  - libstdcxx-ng=15.2.0
+  - libzlib=1.2.13
+  - ncurses=6.6
+  - openssl=1.1.1w
+  - pip=20.1.1
+  - python=2.7.15
+  - python_abi=2.7
+  - readline=8.3
+  - setuptools=44.0.0
+  - sqlite=3.46.0
+  - tk=8.6.13
+  - wheel=0.37.1
+  - zlib=1.2.13
