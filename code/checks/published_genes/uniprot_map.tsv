@@ -1,0 +1,58 @@
+Entry	Entry Name	Gene Names	Protein names	Organism (ID)
+Q3MHM5	TBB4B_BOVIN	TUBB4B TUBB2C	Tubulin beta-4B chain (Tubulin beta-2C chain)	9913
+P62157	CALM_BOVIN	CALM CAM	Calmodulin (CaM)	9913
+Q6B856	TBB2B_BOVIN	TUBB2B	Tubulin beta-2B chain	9913
+P00515	KAP2_BOVIN	PRKAR2A	cAMP-dependent protein kinase type II-alpha regulatory subunit	9913
+P10096	G3P_BOVIN	GAPDH GAPD	Glyceraldehyde-3-phosphate dehydrogenase (GAPDH) (EC 1.2.1.12) (Peptidyl-cysteine S-nitrosylase GAPDH) (EC 2.6.99.-)	9913
+P00829	ATPB_BOVIN	ATP5F1B ATP5B	ATP synthase F(1) complex catalytic subunit beta, mitochondrial (EC 7.1.2.2) (ATP synthase F1 subunit beta)	9913
+P02784	SFP1_BOVIN		Seminal plasma protein PDC-109 (BSP-A1 and BSP-A2) (Seminal vesicle secretory protein 109) (SVSP109)	9913
+Q32KN8	TBA3_BOVIN	TUBA3	Tubulin alpha-3 chain (EC 3.6.5.-) (Alpha-tubulin 3) [Cleaved into: Detyrosinated tubulin alpha-3 chain]	9913
+Q5E946	PARK7_BOVIN	PARK7	Parkinson disease protein 7 homolog (Maillard deglycase) (Parkinsonism-associated deglycase) (Protein DJ-1) (DJ-1) (Protein/nucleic acid deglycase DJ-1) (EC 3.1.2.-, EC 3.5.1.-, EC 3.5.1.124)	9913
+P68103	EF1A1_BOVIN	EEF1A1 EEF1A EF1A	Elongation factor 1-alpha 1 (EF-1-alpha-1) (EC 3.6.5.-) (Elongation factor Tu) (EF-Tu) (Eukaryotic elongation factor 1 A-1) (eEF1A-1)	9913
+P68138	ACTS_BOVIN	ACTA1 ACTA	Actin, alpha skeletal muscle (EC 3.6.4.-) (Alpha-actin-1) [Cleaved into: Actin, alpha skeletal muscle, intermediate form]	9913
+Q2KJD0	TBB5_BOVIN	TUBB5	Tubulin beta-5 chain	9913
+Q3SYU2	EF2_BOVIN	EEF2	Elongation factor 2 (EF-2) (EC 3.6.5.-)	9913
+Q32LE5	ASGL1_BOVIN	ASRGL1	Isoaspartyl peptidase/L-asparaginase (EC 3.4.19.5) (EC 3.5.1.1) (Asparaginase-like protein 1) (Beta-aspartyl-peptidase) (Isoaspartyl dipeptidase) (L-asparagine amidohydrolase) [Cleaved into: Isoaspartyl peptidase/L-asparaginase alpha chain; Isoaspartyl peptidase/L-asparaginase beta chain]	9913
+P79136	CAPZB_BOVIN	CAPZB	F-actin-capping protein subunit beta (CapZ beta)	9913
+Q2YDD9	ADT4_BOVIN	SLC25A31	ADP/ATP translocase 4 (ADP,ATP carrier protein 4) (Adenine nucleotide translocator 4) (ANT 4) (Solute carrier family 25 member 31)	9913
+Q2HJB8	TBA8_BOVIN	TUBA8	Tubulin alpha-8 chain (EC 3.6.5.-) (Alpha-tubulin 8) [Cleaved into: Dephenylalaninated tubulin alpha-8 chain]	9913
+Q3ZBU7	TBB4A_BOVIN	TUBB4A TUBB4	Tubulin beta-4A chain (Tubulin beta-4 chain)	9913
+Q5E956	TPIS_BOVIN	TPI1	Triosephosphate isomerase (TIM) (EC 5.3.1.1) (Methylglyoxal synthase) (EC 4.2.3.3) (Triose-phosphate isomerase)	9913
+P18902	RET4_BOVIN	RBP4	Retinol-binding protein 4 (Plasma retinol-binding protein) (PRBP) (RBP)	9913
+P31800	QCR1_BOVIN	UQCRC1	Cytochrome b-c1 complex subunit 1, mitochondrial (Complex III subunit 1) (Core protein I) (Ubiquinol-cytochrome-c reductase complex core protein 1)	9913
+P41563	IDH3A_BOVIN	IDH3A	Isocitrate dehydrogenase [NAD] subunit alpha, mitochondrial (EC 1.1.1.41) (Isocitrate dehydrogenase subunits 3/4) (Isocitric dehydrogenase subunit alpha) (NAD(+)-specific ICDH subunit alpha)	9913
+P81019	SFP4_BOVIN		Seminal plasma protein BSP-30 kDa (BSP-30K)	9913
+P08728	K1C19_BOVIN	KRT19	Keratin, type I cytoskeletal 19 (Cytokeratin-19) (CK-19) (Keratin-19) (K19)	9913
+P19858	LDHA_BOVIN	LDHA	L-lactate dehydrogenase A chain (LDH-A) (EC 1.1.1.27) (LDH muscle subunit) (LDH-M)	9913
+Q29438	ODFP1_BOVIN	ODF1 ODFP	Outer dense fiber protein 1	9913
+Q2KJE5	G3PT_BOVIN	GAPDHS	Glyceraldehyde-3-phosphate dehydrogenase, testis-specific (EC 1.2.1.12) (Spermatogenic glyceraldehyde-3-phosphate dehydrogenase)	9913
+Q2YDG7	SACA1_BOVIN	SPACA1	Sperm acrosome membrane-associated protein 1	9913
+O77797	AKAP3_BOVIN	AKAP3 AKAP110	A-kinase anchor protein 3 (AKAP-3) (A-kinase anchor protein 110 kDa) (AKAP 110) (Protein kinase A-anchoring protein 3) (PRKA3)	9913
+Q2T9U2	ODFP2_BOVIN	ODF2	Outer dense fiber protein 2 (Cenexin) (Outer dense fiber of sperm tails protein 2)	9913
+A6QPQ5	RM01_BOVIN	MRPL1	Large ribosomal subunit protein uL1m (39S ribosomal protein L1, mitochondrial) (L1mt) (MRP-L1)	9913
+A6QLE1	TDRD7_BOVIN	TDRD7	Tudor domain-containing protein 7	9913
+E1BKT9	E1BKT9_BOVIN	DSP	Desmoplakin	9913
+O62828	O62828_BOVIN		Trifunctional enzyme subunit alpha, mitochondrial (EC 1.1.1.211) (EC 4.2.1.17) (Monolysocardiolipin acyltransferase) (TP-alpha)	9913
+P06833	PYY2_BOVIN	PYY2	Caltrin (Calcium transport inhibitor) (Peptide YY-2) (Peptide YY2) (Seminalplasmin) (SPLN)	9913
+Q2TBQ6	HSPB9_BOVIN	HSPB9	Heat shock protein beta-9 (HspB9)	9913
+Q2TBH0	CMA1A_BOVIN	CIMAP1A ODF3	Ciliary microtubule associated protein 1A (Outer dense fiber of sperm tails protein 3) (Outer dense fiber protein 3)	9913
+E1BJD3	TM190_BOVIN	TMEM190	Transmembrane protein 190	9913
+E1BFV0	E1BFV0_BOVIN	KPNB1	Importin subunit beta-1 (Karyopherin subunit beta-1) (Nuclear factor p97) (Pore targeting complex 97 kDa subunit)	9913
+P79343	P79343_BOVIN	bovine proacrosine	Acrosin (EC 3.4.21.10)	9913
+F1MY02	F1MY02_BOVIN	LOC112442047	Disintegrin and metalloproteinase domain-containing protein 1a-like	9913
+E1BC58	E1BC58_BOVIN	RAB2B	RAB2B, member RAS onco family	9913
+E1BDP0	E1BDP0_BOVIN	LRFN2	Leucine-rich repeat and fibronectin type-III domain-containing protein 2	9913
+A4IFP2	A4IFP2_BOVIN	KRT4	KRT4 protein	9913
+F1MZM5	F1MZM5_BOVIN	ODF1	Outer dense fiber protein 1	9913
+F1MHK9	F1MHK9_BOVIN	ABCA14	ATP binding cassette subfamily A member 14	9913
+F1MJQ1	F1MJQ1_BOVIN	RAB7A	Ras-related protein Rab-7a	9913
+F1MX68	F1MX68_BOVIN	CPVL	Probable serine carboxypeptidase CPVL	9913
+G3MYU2	G3MYU2_BOVIN	KRT77	Keratin 77	9913
+M0QVZ6	M0QVZ6_BOVIN	KRT5 KRT6A	Keratin 6A	9913
+A1XEA5	A1XEA5_BOVIN	KRT18	Keratin 18	9913
+E1BMY9	E1BMY9_BOVIN	WDR64	WD repeat domain 64	9913
+F1MYA6	F1MYA6_BOVIN	IZUMO4	IZUMO family member 4	9913
+A0A3S5ZP41	A0A3S5ZP41_BOVIN		merged	
+E1BLI6	E1BLI6_BOVIN		deleted	
+F1MIN1	F1MIN1_BOVIN		deleted	
+F1MKE7	F1MKE7_BOVIN		merged	
