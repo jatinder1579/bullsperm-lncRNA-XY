@@ -1,9 +1,11 @@
 # Analysis code: lncRNA and mRNA reanalysis of X-sorted, Y-sorted and unsorted bull spermatozoa
 
-Code for the article
+ Warning (December 2026): This code was used on a dataset (PRJNA976949) whose reads probably come mostly from genomic DNA. Check your data for DNA contamination before using this pipeline. A revised version is in preparation.
+ 
+ Code for a reanalysis of public RNA-seq data from X-sorted, Y-sorted and unsorted bull sperm (manuscript in preparation).
 
 > Differentially expressed is not sex-specific: revisiting RNA discovery in X- and Y-sorted bull sperm with two
-> reference genomes (NAR Genomics and Bioinformatics, submitted).
+> reference genomes.
 
 The raw reads are at NCBI (BioProject PRJNA976949; Umar et al. 2025, doi:10.1038/s41598-025-99438-2). The processed
 results (assemblies, lncRNA catalogue, DE tables, counts and downstream summaries) are in a separate Zenodo record
